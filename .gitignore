@@ -1,0 +1,12 @@
+# Private: face photos, webcam captures, log
+dataset/
+intruders/
+lock_log.txt
+*.jpg
+*.jpeg
+
+# Private: trained models
+*.pth
+
+__pycache__/
+.ipynb_checkpoints/
